@@ -24,7 +24,7 @@
 		}
 	},
 	"dependencies": {
-		"hono": "4.11.1",
+		"hono": "4.13.26",
 		"workers-qb": "0.1.1"
 	},
 	"devDependencies": {
@@ -33,7 +33,7 @@
 		"@vitest/runner": "4.1.10",
 		"@vitest/snapshot": "4.1.10",
 		"typescript": "5.9.3",
-		"vitest": "4.1.10",
+		"vitest": "4.1.12",
 		"wrangler": "4.136.1"
 	},
 	"engines": {
